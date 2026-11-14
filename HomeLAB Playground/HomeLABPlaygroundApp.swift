@@ -14,6 +14,8 @@ import SwiftUI
 
 @main
 struct HomeLABPlaygroundApp: App {
+    static let mainWindowID = "main"
+
     init() {
         #if os(macOS)
         RoleRunner.apply(AppRole.current)
@@ -21,7 +23,7 @@ struct HomeLABPlaygroundApp: App {
     }
 
     var body: some Scene {
-        WindowGroup {
+        WindowGroup(id: Self.mainWindowID) {
             #if os(macOS)
             // REM  C-004: a link from Safari's Share menu arrives as homelabplayground://add?link=… . The open window
             // REM  takes it (no second window per link); ShareInbox holds it until that Mac's paste box picks it up.
@@ -35,6 +37,10 @@ struct HomeLABPlaygroundApp: App {
         #if os(macOS)
         Settings {
             SettingsView()
+        }
+        // REM  His word 2026-11-14: run in the menu bar with a home glyph (MenuBarMenu.swift).
+        MenuBarExtra("HomeLAB Playground", systemImage: "house") {
+            MenuBarMenu()
         }
         #endif
     }
