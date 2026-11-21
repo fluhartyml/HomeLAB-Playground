@@ -69,6 +69,21 @@
 //  before anything wider.
 
 // ============================================================================
+// MARK: - MODULES (planned — his word; the Playground builds them, the proven ones spin off as their own apps)
+// ============================================================================
+//
+//  Mediaworks Server — 2026-11-21 13:5x. His words: "i was thinking about home lab playground app and adding a media
+//    works server", then "add it as a module Prequil spinoff" — built here first, as the prequel, then spun off.
+//    Bounds already set elsewhere (his rules, not new ones):
+//      · Software runs on the Lab A / Lab B Mac minis; TerraMaster is supporting hardware (11-18).
+//      · Originals are never replaced; any conversion happens live at play time (Mediaworks, 11-16).
+//      · Runs every job alone, no Terminal or Claude step in the loop (Mediaworks rule).
+//      · Audio lives on Lab A, video on Lab B (Lyceum spans two SSDs).
+//    Not designed yet — map it out with him before any code.
+//  Other modules from 11-18 (Chat-History [18xx] NOV 18): content management/blog (Quarto), DNS, email, contacts,
+//    FTP, web serving, IRC server, Server status (WFC) screen.
+
+// ============================================================================
 // MARK: - REM HISTORY
 // ============================================================================
 //
