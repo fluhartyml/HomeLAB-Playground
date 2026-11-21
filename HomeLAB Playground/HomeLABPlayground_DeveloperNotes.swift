@@ -79,7 +79,11 @@
 //      · Originals are never replaced; any conversion happens live at play time (Mediaworks, 11-16).
 //      · Runs every job alone, no Terminal or Claude step in the loop (Mediaworks rule).
 //      · Audio lives on Lab A, video on Lab B (Lyceum spans two SSDs).
-//    Not designed yet — map it out with him before any code.
+//    Already mapped — Mediaworks is a real app and its server is designed and built there; this module carries that
+//    design, not a new one (his correction 11-21: "isnt it mapped out already because its an actual app?"). See
+//    ~/Developer.complex/Lyceum.mediaworks/mediaworks/DEVELOPER-NOTES.md: Media server (serve the library to other
+//    devices), the stream to iPhone/iPad/Apple TV, DLNAServer.swift (Smart TVs, 166), LibraryPartner.swift (Two Macs,
+//    One Library, 169), RemoteJobs.swift (163).
 //  Other modules from 11-18 (Chat-History [18xx] NOV 18): content management/blog (Quarto), DNS, email, contacts,
 //    FTP, web serving, IRC server, Server status (WFC) screen.
 
