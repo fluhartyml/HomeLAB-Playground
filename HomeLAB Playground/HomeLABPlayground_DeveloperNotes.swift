@@ -73,7 +73,9 @@
 // ============================================================================
 //
 //  Mediaworks Server — 2026-11-21 13:5x. His words: "i was thinking about home lab playground app and adding a media
-//    works server", then "add it as a module Prequil spinoff" — built here first, as the prequel, then spun off.
+//    works server", then "add it as a module Prequil spinoff". PREQUEL, his meaning (11-21): "like in star trek it was first aired in the
+//    60's and its new series are prequils ... the events take place before the 60's tv shows" — Mediaworks came first;
+//    this module is made after it but sits BEFORE it in the story: the server layer Mediaworks stands on.
 //    Bounds already set elsewhere (his rules, not new ones):
 //      · Software runs on the Lab A / Lab B Mac minis; TerraMaster is supporting hardware (11-18).
 //      · Originals are never replaced; any conversion happens live at play time (Mediaworks, 11-16).
